@@ -1,3 +1,5 @@
+
+
 # TemplateLaTeXUQAC
 
 [![Build](https://img.shields.io/circleci/build/github/FlorentinTh/TemplateLaTeXUQAC/master?style=flat-square&token=0fdc873e50de49d6e9868ff847d740d20813f3bd)](https://circleci.com/gh/FlorentinTh/TemplateLaTeXUQAC) [![Last Commit](https://img.shields.io/github/last-commit/FlorentinTh/TemplateLaTeXUQAC?style=flat-square)](https://github.com/FlorentinTh/TemplateLaTeXUQAC/commits/master) [![License](https://img.shields.io/github/license/FlorentinTh/TemplateLaTeXUQAC?style=flat-square)](https://github.com/FlorentinTh/TemplateLaTeXUQAC/blob/master/LICENSE)
@@ -10,7 +12,7 @@ Ce projet est un gabarit LaTeX pour la rédaction de documents pour l'Universit�
 
 **[Florentin Thullier](https://github.com/florentinth)** - _2018_
 
-_**Contact :** [florentin.thullier1@uqac.ca](florentin.thullier1@uqa.ca)_
+_**Contact :** [florentin.thullier1@uqac.ca](mailto:florentin.thullier1@uqac.ca)_
 
 ## Prérequis
 
